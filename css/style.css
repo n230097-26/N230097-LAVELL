@@ -1,0 +1,74 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background: #fff5f8; color: #333; }
+
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; background: white; box-shadow: 0 2px 15px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+
+
+.logo-area { display: flex; align-items: center; gap: 12px; }
+.logo-icon {
+  width: 50px; height: 50px;
+  background: linear-gradient(135deg, #ff4e8d, #ff9a3d);
+  color: white; font-family: 'Playfair Display', serif;
+  font-size: 28px; font-weight: bold;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(255,78,141,0.4);
+  border: 2px solid gold;
+}
+.logo-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px; letter-spacing: 4px;
+  background: linear-gradient(90deg, #ff4e8d, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+}
+.logo-text span { font-size: 9px; letter-spacing: 4px; color: #888; }
+
+nav a { margin: 0 12px; text-decoration: none; color: #333; font-weight: 500; }
+nav a:hover { color: #ff4e8d; }
+.cart-btn { background: #ff4e8d; color: white; border: none; padding: 8px 18px; border-radius: 20px; cursor: pointer; }
+
+
+.banner { text-align: center; padding: 70px 20px; background: linear-gradient(135deg, #ffe0ec, #fff3d6); }
+.banner h2 { font-family: 'Playfair Display', serif; font-size: 42px; color: #333; }
+.banner p { margin: 12px 0 20px; color: #666; }
+.banner button { background: #ff4e8d; color: white; border: none; padding: 12px 30px; border-radius: 25px; font-size: 16px; cursor: pointer; }
+
+
+.products { padding: 50px 40px; text-align: center; }
+.products h2 { font-family: 'Playfair Display', serif; font-size: 32px; }
+.sub-title { color: #888; margin: 8px 0 30px; }
+.product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; max-width: 1000px; margin: 0 auto; }
+.product-card { background: white; padding: 25px 20px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); position: relative; transition: 0.3s; }
+.product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(255,78,141,0.2); }
+.product-img { font-size: 55px; margin-bottom: 10px; }
+.badge { position: absolute; top: 12px; right: 12px; background: gold; color: #333; font-size: 11px; font-weight: bold; padding: 4px 10px; border-radius: 20px; }
+.product-card h3 { font-size: 18px; margin: 5px 0; }
+.desc { font-size: 13px; color: #888; margin-bottom: 10px; }
+.price { font-weight: bold; color: #ff4e8d; font-size: 18px; margin-bottom: 12px; }
+.price del { color: #aaa; font-size: 13px; font-weight: normal; }
+.product-card button { background: #333; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; width: 100%; }
+.product-card button:hover { background: #ff4e8d; }
+
+footer { text-align: center; padding: 30px; background: #333; color: white; margin-top: 20px; }
+footer h3 { letter-spacing: 5px; color: gold; }
+
+@media (max-width: 768px) {
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+  header { flex-direction: column; gap: 15px; }
+  .banner h2 { font-size: 30px; }
+}
+
+footer { background: #2b2b2b; color: white; padding: 40px 40px 10px; margin-top: 20px; }
+.footer-container { display: flex; justify-content: space-between; max-width: 1000px; margin: 0 auto; gap: 30px; text-align: left; }
+.footer-brand h3 { letter-spacing: 5px; color: gold; font-size: 24px; margin-bottom: 10px; }
+.footer-brand p { font-size: 13px; color: #bbb; line-height: 1.6; }
+.footer-contact h4, .footer-links h4 { color: #ff9a3d; margin-bottom: 12px; }
+.footer-contact p { font-size: 14px; margin-bottom: 8px; color: #ddd; }
+.footer-links a { display: block; color: #ddd; text-decoration: none; font-size: 14px; margin-bottom: 8px; }
+.footer-links a:hover { color: #ff4e8d; }
+.footer-bottom { text-align: center; border-top: 1px solid #444; margin-top: 30px; padding: 15px 0; font-size: 13px; color: #aaa; }
+@media (max-width: 768px) { .footer-container { flex-direction: column; text-align: center; } }
